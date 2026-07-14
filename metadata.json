@@ -1,0 +1,6 @@
+{
+  "name": "CryptoX",
+  "description": "A premium, futuristic cryptocurrency SaaS landing page with real-time portfolio simulations, interactive charts, and institutional-grade trading analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
